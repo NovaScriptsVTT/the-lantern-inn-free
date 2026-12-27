@@ -1,0 +1,112 @@
+{
+ "name": "The Lantern Inn: GM guide",
+ "ownership": {
+  "default": 0
+ },
+ "pages": [
+  {
+   "name": "Start here",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 1000,
+   "text": {
+    "format": 1,
+    "content": "<p><em>A complete short mystery for one evening. For 3 to 5 characters in any d20 fantasy game. Free edition 0.9.0.</em></p>\n<p><img src=\"modules/the-lantern-inn-free/maps/guide-day.webp\"></p>"
+   }
+  },
+  {
+   "name": "The problem",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 2000,
+   "text": {
+    "format": 1,
+    "content": "<p>The Lantern Inn stands alone on the moor road. Last night the map-maker <strong>Ines Corrow</strong> paid for Room Three. This morning her bed is still made, her boots are on the floor and nobody has seen her go. Her brother <strong>Teo</strong> has ridden all night. He offers 50 gold to whoever finds her before the four o'clock coach leaves, because he is sure that somebody on that coach knows something.</p>"
+   }
+  },
+  {
+   "name": "What really happened",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 3000,
+   "text": {
+    "format": 1,
+    "content": "<p><em>For the GM only.</em></p>\n<p>Ines carries an old land survey. It proves that the moor belongs to the villages, not to Lord Ashby. <strong>Garran Moll</strong>, who calls himself a wool buyer, works for Ashby and came for that paper.</p>\n<p>At two in the morning Moll knocked on her door and then tried the lock. Ines went out of the window without her boots, ran round the house in the mud and knocked at the kitchen. <strong>Osk</strong>, the cook, let her in and hid her in the pantry behind the barrels. She is there now, unhurt, cold and listening. Osk has promised to tell nobody, because neither of them knows who else works for Ashby.</p>"
+   }
+  },
+  {
+   "name": "Running it",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 4000,
+   "text": {
+    "format": 1,
+    "content": "<p>Use <strong>Easy 10, Medium 15, Hard 20</strong> for checks, or your own game's numbers. One square is 5 feet. The numbers below match the map.</p>\n<p><strong>Looking is free.</strong> A character who looks in the right place finds the clue. Roll only to get more out of it, to lie, or to do something unseen.</p>\n<p><strong>The clock.</strong> It is one in the afternoon. Searching a room or talking to one person properly takes about half an hour, so there is time for six things. The party can split up. Moll is searching too:</p>\n<table>\n<thead>\n<tr>\n<th>Time</th>\n<th>What Moll does</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Two o'clock</td>\n<td>He sits in the snug (9) and reads the guest ledger.</td>\n</tr>\n<tr>\n<td>Three o'clock</td>\n<td>He asks Osk for hot water and looks round the kitchen (3) while it boils.</td>\n</tr>\n<tr>\n<td>Half past three</td>\n<td>He tries the pantry (4). If nobody stops him, he finds Ines.</td>\n</tr>\n<tr>\n<td>Four o'clock</td>\n<td>The coach leaves. Moll is on it.</td>\n</tr>\n</tbody>\n</table>"
+   }
+  },
+  {
+   "name": "The places",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 5000,
+   "text": {
+    "format": 1,
+    "content": "<p><strong>1. The road.</strong> A cart, a signpost and the inn's sign. The coach stops here at four.</p>\n<p><strong>2. Common room.</strong> Fire, bar and three tables. <strong>Teo</strong> cannot sit still. <strong>Marrit Dole</strong>, the innkeeper, says Ines ate alone, drew all evening and asked how old the walls were. <em>In the hearth</em> lies a half-burnt letter: \"... the survey, whole, or do not come back. A.\"</p>\n<p><strong>3. Kitchen.</strong> <strong>Osk</strong> keeps chopping while he talks. There were six at breakfast, and there are seven washed plates on the table. A bowl of broth is being kept warm. <em>Outside the yard door</em> are small bare footprints in the mud. They come from round the back of the house and stop at the step.</p>\n<p><strong>4. Pantry.</strong> Three barrels stand in a neat arc in front of the corner. The dust shows that they were moved last night. Behind them are a blanket, a plate, and Ines.</p>\n<p><strong>5. Room One, Garran Moll.</strong> Locked (Medium to open). Three wool samples on the table, all cut from the same cloth, with the shop's label still on. Under the bed: a short crowbar and a list of guests with Ines's name underlined.</p>\n<p><strong>6. Room Two, the widow Sefa Lorne.</strong> She sleeps badly and likes to be asked. At about two she heard three knocks next door, then a man's soft voice: \"Only business, mistress.\" Then a window.</p>\n<p><strong>7. Room Three.</strong> The bed was never slept in. The window is on the latch and there is mud on the sill, on the <em>outside</em>. Her boots are wet from the evening before. On the table is a plan of the inn with one corner cut off. Beside it she has written: \"Outside, 24 paces. Inside, 20. Where are the other four?\"</p>\n<p><strong>8. Corridor.</strong> A creaking board outside Room Three. Nobody can stand there quietly (Hard).</p>\n<p><strong>9. Snug.</strong> The ledger lies open. Moll signed in as a wool buyer from Harl. Marrit or any trader knows that Harl sells no wool before spring.</p>\n<p><strong>10. Lantern room.</strong> A brass lantern on a stone foot, a ring set in the floor, and a bookcase nobody can shift. Marrit keeps the lantern lit day and night. Her grandmother told her to, and never told her why.</p>"
+   }
+  },
+  {
+   "name": "Putting it together",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 6000,
+   "text": {
+    "format": 1,
+    "content": "<p>The party needs two answers.</p>\n<ul>\n<li><strong>Where is Ines?</strong> Plates, broth, footprints and barrels all point to the pantry.</li>\n<li><strong>Who is she hiding from?</strong> Letter, wool, ledger and the widow all point to Moll.</li>\n</ul>\n<p>If they are stuck, Osk walks past with the bowl of broth and forgets to say who it is for.</p>\n<p><strong>Talking to Osk.</strong> He gives nothing away to threats. He opens up if Teo is with them, if they bring Ines's boots, or if they tell him what they know about Moll (Easy).</p>\n<p><strong>Talking to Moll.</strong> He is polite until he is caught. With two of the four proofs in front of the common room, he stops lying and starts to bargain: 100 gold for the paper. He will not fight five people. He will grab the paper and run for the coach if he sees a chance (Medium to stop him).</p>"
+   }
+  },
+  {
+   "name": "How it ends",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 7000,
+   "text": {
+    "format": 1,
+    "content": "<ul>\n<li><strong>Ines is found and Moll is unmasked.</strong> Marrit bars the door until the coach has gone, without him. Teo pays. The survey reaches the villages, and the party can drink free at the Lantern for life.</li>\n<li><strong>Ines is found and slips away.</strong> The party gets brother and sister out by the kitchen door and never confronts Moll. Teo pays. Moll knows their faces now.</li>\n<li><strong>Moll finds her first.</strong> He has the paper and Ines is shaken but safe. The party has until the coach leaves to buy, trick or take it back. If they fail, Teo pays half, and Ashby's fences go up in spring.</li>\n<li><strong>The party helps Moll.</strong> He pays 100 gold, on time. Osk never cooks for them again, and the villages will remember it.</li>\n</ul>\n<p>When it is over, Ines looks at the lantern room bookcase for a long time. \"Four paces,\" she says. \"Somebody hid four whole paces.\" That door stays shut in this story, and the mystery of Room Three is solved without it.</p>"
+   }
+  },
+  {
+   "name": "Using the map",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 8000,
+   "text": {
+    "format": 1,
+    "content": "<p><strong>In Foundry:</strong> walls, doors and lamps are in place, and it is daylight, so everybody can see. Drop your own tokens. Click a door to open it.</p>\n<p><strong>On another tabletop:</strong> make a page of 30 by 20 squares and stretch the gridless map to the whole page.</p>\n<p><em>This pack has not been playtested with a live group yet. Read it once before you run it.</em></p>"
+   }
+  }
+ ]
+}

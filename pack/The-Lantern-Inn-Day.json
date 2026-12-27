@@ -1,0 +1,1074 @@
+{
+ "name": "The Lantern Inn: The Guest in Room Three",
+ "width": 3840,
+ "height": 2560,
+ "padding": 0,
+ "grid": {
+  "type": 1,
+  "size": 128,
+  "distance": 5,
+  "units": "ft",
+  "alpha": 0.22,
+  "color": "#000000",
+  "style": "solidLines",
+  "thickness": 1
+ },
+ "tokenVision": true,
+ "fog": {
+  "mode": 1
+ },
+ "environment": {
+  "darknessLevel": 0,
+  "darknessLock": false,
+  "globalLight": {
+   "enabled": true
+  },
+  "cycle": true
+ },
+ "initial": {
+  "x": 1920,
+  "y": 1280,
+  "scale": 0.4
+ },
+ "levels": [
+  {
+   "_id": "27a8224bb9524f97",
+   "name": "Map",
+   "elevation": {
+    "bottom": 0,
+    "top": null
+   },
+   "background": {
+    "src": "modules/the-lantern-inn-free/maps/day.webp",
+    "color": "#0c0d14"
+   }
+  }
+ ],
+ "initialLevel": "27a8224bb9524f97",
+ "walls": [
+  {
+   "_id": "1fb907f995a77336",
+   "c": [
+    384,
+    256,
+    3456,
+    256
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "d19bb371c9164c21",
+   "c": [
+    384,
+    256,
+    384,
+    512
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "dba2325dfacfbfc8",
+   "c": [
+    384,
+    640,
+    384,
+    2176
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "442fe7e65219cbe9",
+   "c": [
+    3456,
+    256,
+    3456,
+    2176
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "515af29782c21c4e",
+   "c": [
+    384,
+    2176,
+    1024,
+    2176
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "0d3d85836e6eaee5",
+   "c": [
+    1280,
+    2176,
+    3456,
+    2176
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "8d3ac373f1d72b91",
+   "c": [
+    384,
+    1024,
+    640,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "c4002291581162ec",
+   "c": [
+    768,
+    1024,
+    1792,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "3faceda5e27d2781",
+   "c": [
+    1408,
+    256,
+    1408,
+    640
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "6dbd2a6cf98c729b",
+   "c": [
+    1408,
+    768,
+    1408,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "76e8d647422fbd9e",
+   "c": [
+    1792,
+    256,
+    1792,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "6e48d30e757a4f51",
+   "c": [
+    2304,
+    256,
+    2304,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "a23cd8e79fcf6ea1",
+   "c": [
+    2816,
+    256,
+    2816,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "7b4020f008bc8fa9",
+   "c": [
+    1792,
+    1024,
+    1920,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "cd7071851cedb9f6",
+   "c": [
+    2048,
+    1024,
+    2432,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "9caf6524aa14ea6a",
+   "c": [
+    2560,
+    1024,
+    3072,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "70404e0440191fe2",
+   "c": [
+    3200,
+    1024,
+    3456,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "2abef234a2a99534",
+   "c": [
+    1792,
+    1280,
+    1792,
+    1664
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "66307f2327dbac03",
+   "c": [
+    1792,
+    1792,
+    1792,
+    2176
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "d36f210ddc11a37b",
+   "c": [
+    1792,
+    1280,
+    2560,
+    1280
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "635d56320f9c778a",
+   "c": [
+    2688,
+    1280,
+    3456,
+    1280
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "d6c962652f61384d",
+   "c": [
+    2176,
+    1280,
+    2176,
+    2176
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "b7b03fcd6f9636cd",
+   "c": [
+    2944,
+    1280,
+    2944,
+    1408
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "2f5fcc65fe30dde5",
+   "c": [
+    2944,
+    1536,
+    2944,
+    2176
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "ca9a23aedf559f89",
+   "c": [
+    2944,
+    1664,
+    3200,
+    1664
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "ccd6cdf668a872bf",
+   "c": [
+    3328,
+    1664,
+    3456,
+    1664
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  },
+  {
+   "_id": "fa1482780ac789c5",
+   "c": [
+    640,
+    1024,
+    768,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 1,
+   "ds": 0,
+   "animation": {
+    "type": "swing",
+    "texture": "modules/the-lantern-inn-free/maps/door-wood.webp",
+    "double": false,
+    "direction": 1,
+    "duration": 750,
+    "strength": 1.0,
+    "flip": false
+   },
+   "flags": {}
+  },
+  {
+   "_id": "b68fe9cbd8575fe2",
+   "c": [
+    1408,
+    640,
+    1408,
+    768
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 1,
+   "ds": 0,
+   "animation": {
+    "type": "swing",
+    "texture": "modules/the-lantern-inn-free/maps/door-wood.webp",
+    "double": false,
+    "direction": 1,
+    "duration": 750,
+    "strength": 1.0,
+    "flip": false
+   },
+   "flags": {}
+  },
+  {
+   "_id": "2d1c91c378e53917",
+   "c": [
+    1920,
+    1024,
+    2048,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 1,
+   "ds": 0,
+   "animation": {
+    "type": "swing",
+    "texture": "modules/the-lantern-inn-free/maps/door-wood.webp",
+    "double": false,
+    "direction": 1,
+    "duration": 750,
+    "strength": 1.0,
+    "flip": false
+   },
+   "flags": {}
+  },
+  {
+   "_id": "2490432cc6d72e74",
+   "c": [
+    2432,
+    1024,
+    2560,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 1,
+   "ds": 0,
+   "animation": {
+    "type": "swing",
+    "texture": "modules/the-lantern-inn-free/maps/door-wood.webp",
+    "double": false,
+    "direction": 1,
+    "duration": 750,
+    "strength": 1.0,
+    "flip": false
+   },
+   "flags": {}
+  },
+  {
+   "_id": "2584da8b80cfcaff",
+   "c": [
+    3072,
+    1024,
+    3200,
+    1024
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 1,
+   "ds": 0,
+   "animation": {
+    "type": "swing",
+    "texture": "modules/the-lantern-inn-free/maps/door-wood.webp",
+    "double": false,
+    "direction": 1,
+    "duration": 750,
+    "strength": 1.0,
+    "flip": false
+   },
+   "flags": {}
+  },
+  {
+   "_id": "008b005f3fd6a815",
+   "c": [
+    1792,
+    1664,
+    1792,
+    1792
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 1,
+   "ds": 0,
+   "animation": {
+    "type": "swing",
+    "texture": "modules/the-lantern-inn-free/maps/door-wood.webp",
+    "double": false,
+    "direction": 1,
+    "duration": 750,
+    "strength": 1.0,
+    "flip": false
+   },
+   "flags": {}
+  },
+  {
+   "_id": "b25d13055db52d38",
+   "c": [
+    1024,
+    2176,
+    1280,
+    2176
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 1,
+   "ds": 0,
+   "animation": {
+    "type": "swing",
+    "texture": "modules/the-lantern-inn-free/maps/door-wood.webp",
+    "double": true,
+    "direction": 1,
+    "duration": 750,
+    "strength": 1.0,
+    "flip": false
+   },
+   "flags": {}
+  },
+  {
+   "_id": "d48bfbab92e0e398",
+   "c": [
+    384,
+    512,
+    384,
+    640
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 1,
+   "ds": 0,
+   "animation": {
+    "type": "swing",
+    "texture": "modules/the-lantern-inn-free/maps/door-wood.webp",
+    "double": false,
+    "direction": 1,
+    "duration": 750,
+    "strength": 1.0,
+    "flip": false
+   },
+   "flags": {}
+  },
+  {
+   "_id": "aa422fff5f92aa12",
+   "c": [
+    2560,
+    1280,
+    2688,
+    1280
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 1,
+   "ds": 0,
+   "animation": {
+    "type": "swing",
+    "texture": "modules/the-lantern-inn-free/maps/door-wood.webp",
+    "double": false,
+    "direction": 1,
+    "duration": 750,
+    "strength": 1.0,
+    "flip": false
+   },
+   "flags": {}
+  },
+  {
+   "_id": "ee90ad815a11f7b1",
+   "c": [
+    2944,
+    1408,
+    2944,
+    1536
+   ],
+   "move": 20,
+   "sight": 20,
+   "light": 20,
+   "sound": 20,
+   "dir": 0,
+   "door": 0,
+   "ds": 0,
+   "flags": {}
+  }
+ ],
+ "lights": [
+  {
+   "_id": "555c7856248d989a",
+   "name": "hearth",
+   "x": 499,
+   "y": 1600,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 34.0,
+    "bright": 12.8,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "01fae2e553954a30",
+   "name": "bar",
+   "x": 1651,
+   "y": 1267,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 22.0,
+    "bright": 8.2,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "e8ebb90e4062d7ab",
+   "name": "table",
+   "x": 1485,
+   "y": 1933,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 20.0,
+    "bright": 7.5,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "8a6920330ed6b0ba",
+   "name": "oven",
+   "x": 922,
+   "y": 397,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 24.0,
+    "bright": 9.0,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "fbe7674661dd18cc",
+   "name": "pantry",
+   "x": 1715,
+   "y": 358,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 14.4,
+    "bright": 5.4,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "a5041aa5347f6374",
+   "name": "room-1",
+   "x": 2214,
+   "y": 358,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 17.6,
+    "bright": 6.6,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "9ce7ad887857d103",
+   "name": "room-2",
+   "x": 2726,
+   "y": 358,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 17.6,
+    "bright": 6.6,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "05df1ea2c217cf67",
+   "name": "room-3",
+   "x": 3366,
+   "y": 358,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 19.2,
+    "bright": 7.2,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "242d8862bd64c12c",
+   "name": "hall",
+   "x": 2240,
+   "y": 1069,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 24.0,
+    "bright": 9.0,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "868ffc40874b23bd",
+   "name": "snug",
+   "x": 1856,
+   "y": 2086,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 18.0,
+    "bright": 6.7,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "efc1b3e303e68b9f",
+   "name": "porch",
+   "x": 1357,
+   "y": 2234,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 18.0,
+    "bright": 6.7,
+    "color": "#ffb866",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  },
+  {
+   "_id": "238bab2196ab1067",
+   "name": "The lantern",
+   "x": 2560,
+   "y": 1728,
+   "rotation": 0,
+   "walls": true,
+   "vision": false,
+   "hidden": false,
+   "locked": true,
+   "config": {
+    "dim": 20,
+    "bright": 7.5,
+    "color": "#ffd07a",
+    "alpha": 0.3,
+    "angle": 360,
+    "attenuation": 0.5,
+    "luminosity": 0.5,
+    "coloration": 1,
+    "animation": {
+     "type": "torch",
+     "speed": 2,
+     "intensity": 2
+    }
+   },
+   "flags": {}
+  }
+ ],
+ "thumb": "modules/the-lantern-inn-free/maps/thumb.webp",
+ "navigation": true,
+ "_stats": {
+  "coreVersion": "14.371"
+ }
+}
