@@ -39,6 +39,18 @@ Download `The-Lantern-Inn-other-tabletops` from the [latest release](https://git
 
 On [Patreon](https://www.patreon.com/novascripts) the inn has a second and a third face. At midnight seven dead guests come back, and only the lit lantern room keeps them out. If somebody puts the lantern out, a hidden passage opens and no room is safe. One panel previews, applies and undoes each change.
 
+## Videos
+
+Recorded in Foundry VTT, with music and captions added. They show the member edition. The free module has the Day map and the mystery.
+
+**Would You Put Out the Lantern?** One night at the inn, seen by a player (1:52)
+
+https://github.com/user-attachments/assets/1ba002f6-1774-4ec5-8e63-bb0f6c9235ef
+
+**GM Screen vs Player Screen:** the same minutes on both screens (1:40)
+
+https://github.com/user-attachments/assets/aaaf35fa-57de-4749-8b7d-8ebb1a8ced2d
+
 ## Use
 
 You may use and change these files for your own games, including showing them to your players and on streams. Please do not resell them or upload them again somewhere else. Details: [Terms.md](Terms.md).
