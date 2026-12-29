@@ -9,7 +9,7 @@ A free inn map and a complete short mystery for one evening. Last night the map-
 1. In Foundry, open Add-on Modules and click Install Module.
 2. Paste this manifest URL and click Install:
 
-   `https://github.com/Aneeqkhan29/the-lantern-inn-free/releases/latest/download/module.json`
+   `https://github.com/NovaScriptsVTT/the-lantern-inn-free/releases/latest/download/module.json`
 3. Open your world and enable **The Lantern Inn (Free)** under Manage Modules.
 4. Open the Scenes tab and click **Add The Lantern Inn**.
 
@@ -33,7 +33,7 @@ What a player sees:
 
 ## Other tabletops
 
-Download `The-Lantern-Inn-other-tabletops` from the [latest release](https://github.com/Aneeqkhan29/the-lantern-inn-free/releases/latest). It has the map with and without a grid (3840 × 2560 pixels), the guide as a PDF, and a Foundry scene file for setting it up by hand.
+Download `The-Lantern-Inn-other-tabletops` from the [latest release](https://github.com/NovaScriptsVTT/the-lantern-inn-free/releases/latest). It has the map with and without a grid (3840 × 2560 pixels), the guide as a PDF, and a Foundry scene file for setting it up by hand.
 
 ## The member edition
 
